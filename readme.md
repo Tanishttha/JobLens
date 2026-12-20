@@ -10,11 +10,13 @@
 
 </div>
 
+![JobLens Chrome extension showing a 95% Likely Genuine assessment and role details alongside a Google Cloud job listing on LinkedIn](./public/1.png)
+
 JobLens brings two questions into the same browser panel. **What does this job actually require?** And **which of those skills appear in my résumé?** Highlight a listing with the Chrome extension or paste it into the web app. JobLens extracts the role details, explains potential scam signals, and shows the skills behind your match score.
 
 ## Try an example
 
-Open the [web demo](https://fake-job.vercel.app/), choose **Enter job text**, and paste this sample listing.
+Open the [web demo]([https://fake-job.vercel.app/](https://job-lensai.vercel.app/)), choose **Enter job text**, and paste this sample listing.
 
 > We’re hiring a remote backend engineering intern to build Python APIs with FastAPI and maintain PostgreSQL databases. The internship lasts three months. Applicants should be comfortable writing tests and reviewing pull requests.
 
